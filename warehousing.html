@@ -696,14 +696,7 @@
 	else initHeadroom();
 })();
 
-function googleTranslateElementInit() {
-  new google.translate.TranslateElement({
-    pageLanguage: 'en',
-    includedLanguages: 'en,fr,es,de,it,pt,ru,zh-CN,ar',
-    layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
-    autoDisplay: false
-  }, 'google_translate_element');
-}
+
 
 window.addEventListener('message', function(event) {
 	if (event.data && event.data.action === 'closeCookieWidget') {

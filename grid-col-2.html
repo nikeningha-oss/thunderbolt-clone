@@ -70,16 +70,6 @@
 		.kariez-topbar .topbar-right a:hover { color: #FFCC00; }
 		@media (max-width: 991px) { .kariez-topbar { display: none; } }
 
-		/* ---------- 2. Language Switcher ---------- */
-		#google_translate_element { display: inline-block; margin-left: 20px; }
-		@media (max-width: 1024px) { #google_translate_element { display: none !important; } }
-		@media (min-width: 1025px) {
-			.goog-te-gadget-simple { background-color: transparent !important; border: 1px solid rgba(255,255,255,0.4) !important; padding: 8px 15px !important; border-radius: 30px !important; display: inline-flex !important; align-items: center !important; justify-content: center !important; }
-			.goog-te-gadget-simple span, .goog-te-gadget-simple a, .goog-te-gadget-simple div { color: #ffffff !important; font-family: 'DM Sans', sans-serif !important; font-size: 14px !important; }
-			.goog-te-gadget-icon { display: none !important; }
-		}
-		body { top: 0 !important; }
-		.skiptranslate iframe { display: none !important; }
 
 		/* ============================================================
 		   FIXED HEADER & NAVIGATION (DESKTOP)
@@ -1030,22 +1020,7 @@ document.addEventListener("DOMContentLoaded", function() {
 		window.scrollTo({top:0, behavior:'smooth'});
 	});
 
-	// Google Translate
-	function googleTranslateElementInit() {
-		new google.translate.TranslateElement({
-			pageLanguage: 'en',
-			includedLanguages: 'en,fr,es,de,it,pt,ru,zh-CN,ar',
-			layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
-			autoDisplay: false
-		}, 'google_translate_element');
-	}
-	window.googleTranslateElementInit = googleTranslateElementInit;
-	setTimeout(function(){
-		var s = document.createElement('script');
-		s.src = '//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
-		s.async = true;
-		document.body.appendChild(s);
-	}, 1500);
+
 });
 </script>
 

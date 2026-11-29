@@ -110,6 +110,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['login'])) {
         <button class="btn" type="submit" name="login"><i class="fa-solid fa-right-to-bracket"></i> Sign in</button>
     </form>
 </div>
+<a href="index.html" class="back-btn">
+    <i class="fa-solid fa-arrow-left"></i>
+</a>
 
 <script>
 window.addEventListener('load', function () {

@@ -44,12 +44,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['contact_submit'])) {
 
             $success_message = 'Thank you! Your message has been sent successfully.';
 
-        } catch (Throwable $e) {
-
-            // Record the technical error without exposing it to visitors.
-            error_log('Contact form email error: ' . $e->getMessage());
-
-            $error_message = 'Sorry, your message could not be sent. Please try again later.';
+        }    catch (Throwable $e) {
+            // TEMPORARY DEBUGGING
+            $error_message = 'DEBUG ERROR: ' . $e->getMessage();
         }
     }
 }
@@ -294,7 +291,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['contact_submit'])) {
 								</li>
 								<li class="menu-item"><a href="about.html">About Us</a></li>
 								<li class="menu-item"><a href="track.html">Track Consignment</a></li>
-								<li class="menu-item current-menu-item"><a href="contact.html">Contact</a></li>
+								<li class="menu-item current-menu-item"><a href="contact.php">Contact</a></li>
 							</ul>
 						</div>
 					</nav>
@@ -523,11 +520,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['contact_submit'])) {
 							<h2 class="main-title" style="color:#fff; font-size:20px; font-weight:600; margin:0 0 22px; font-family:'Outfit',sans-serif;">Company Links</h2>
 							<ul id="menu-footer-menu-1" class="kariez-navbar" style="list-style:none;padding:0;margin:0;">
 								<li class="menu-item"><a href="service.html">Services</a></li>
-								<li class="menu-item"><a href="contact.html">Contact Us</a></li>
+								<li class="menu-item"><a href="contact.php">Contact Us</a></li>
 								<li class="menu-item"><a href="disclaimer.html">Disclaimer</a></li>
 								<li class="menu-item"><a href="job-application.html">Careers</a></li>
 								<li class="menu-item"><a href="privacy-policy.html">Privacy Policy</a></li>
-								<li class="menu-item"><a href="contact.html">Location</a></li>
+								<li class="menu-item"><a href="contact.php">Location</a></li>
 							</ul>
 						</div>
 
@@ -536,7 +533,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['contact_submit'])) {
 							<h2 class="main-title" style="color:#fff; font-size:20px; font-weight:600; margin:0 0 22px; font-family:'Outfit',sans-serif;">Company Service</h2>
 							<ul id="menu-footer-menu-2" class="kariez-navbar" style="list-style:none;padding:0;margin:0;">
 								<li class="menu-item"><a href="service.html">What We Do</a></li>
-								<li class="menu-item"><a href="contact.html">Request a Freight</a></li>
+								<li class="menu-item"><a href="contact.php">Request a Freight</a></li>
 								<li class="menu-item"><a href="track.html">Track &amp; Trace</a></li>
 								<li class="menu-item"><a href="air-freight.html">Air Freight</a></li>
 								<li class="menu-item"><a href="railway-transport.html">Rail Freight</a></li>
@@ -580,8 +577,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['contact_submit'])) {
 					<ul id="menu-copyright-menu" class="kariez-navbar" style="list-style:none;padding:0;margin:0;display:flex;gap:24px;">
 						<li class="menu-item"><a href="privacy-policy.html">Privacy</a></li>
 						<li class="menu-item"><a href="terms-condition.html">Terms &amp; Conditions</a></li>
-						<li class="menu-item"><a href="contact.html">Site map</a></li>
-						<li class="menu-item"><a href="contact.html">Contact</a></li>
+						<li class="menu-item"><a href="contact.php">Site map</a></li>
+						<li class="menu-item"><a href="contact.php">Contact</a></li>
 					</ul>
 				</div>
 			</div>
